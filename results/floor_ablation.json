@@ -1,0 +1,91 @@
+{
+ "_source": "measured",
+ "_provenance": {
+  "floor_off": "git de96144 (Compass run before recall floor was added in 0b9c489)",
+  "floor_on": "results/main_results.json (final grid, git c3cb0c3)"
+ },
+ "r_floor_on": 0.93,
+ "r_floor_off": 0.0,
+ "cells": {
+  "faiss_hnsw|static": {
+   "floor_off": {
+    "recall": 0.967,
+    "attainment": 1.0
+   },
+   "floor_on": {
+    "recall": 0.967,
+    "attainment": 0.933
+   }
+  },
+  "faiss_hnsw|drift": {
+   "floor_off": {
+    "recall": 0.972,
+    "attainment": 0.85
+   },
+   "floor_on": {
+    "recall": 0.972,
+    "attainment": 0.967
+   }
+  },
+  "faiss_hnsw|growth": {
+   "floor_off": {
+    "recall": 0.943,
+    "attainment": 0.8
+   },
+   "floor_on": {
+    "recall": 0.951,
+    "attainment": 0.95
+   }
+  },
+  "faiss_hnsw|multiclass": {
+   "floor_off": {
+    "recall": 0.954,
+    "attainment": 0.7
+   },
+   "floor_on": {
+    "recall": 0.959,
+    "attainment": 0.967
+   }
+  },
+  "pgvector_hnsw|static": {
+   "floor_off": {
+    "recall": 0.97,
+    "attainment": 1.0
+   },
+   "floor_on": {
+    "recall": 0.959,
+    "attainment": 0.917
+   }
+  },
+  "pgvector_hnsw|drift": {
+   "floor_off": {
+    "recall": 0.969,
+    "attainment": 0.95
+   },
+   "floor_on": {
+    "recall": 0.971,
+    "attainment": 0.917
+   }
+  },
+  "pgvector_hnsw|growth": {
+   "floor_off": {
+    "recall": 0.946,
+    "attainment": 0.967
+   },
+   "floor_on": {
+    "recall": 0.95,
+    "attainment": 0.9
+   }
+  },
+  "pgvector_hnsw|multiclass": {
+   "floor_off": {
+    "recall": 0.946,
+    "attainment": 0.817
+   },
+   "floor_on": {
+    "recall": 0.95,
+    "attainment": 0.733
+   }
+  }
+ }
+}

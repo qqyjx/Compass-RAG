@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Compass: Online Vector-Index Tuning under Non-Stationary Latency SLOs for Retrieval-Augmented Generation"
+abstract: >-
+  Compass is a drop-in wrapper that tunes a host ANN index's search width online from query
+  feedback, holding a moving latency SLO for retrieval-augmented generation without offline
+  training or host modification.
+type: software
+authors:
+  - given-names: Yifan
+    family-names: Xiao
+    orcid: "https://orcid.org/0009-0004-6447-3242"
+    affiliation: "Peking University"
+  - given-names: Dexuan
+    family-names: Xu
+    orcid: "https://orcid.org/0000-0003-3100-5886"
+    affiliation: "Peking University"
+  - given-names: Yiwei
+    family-names: Lou
+    orcid: "https://orcid.org/0000-0002-5618-3366"
+    affiliation: "Peking University"
+  - given-names: Yu
+    family-names: Huang
+    orcid: "https://orcid.org/0000-0002-1138-1828"
+    affiliation: "Peking University"
+license: MIT
+keywords:
+  - vector database
+  - approximate nearest neighbor search
+  - retrieval-augmented generation
+  - online index tuning
+  - contextual bandit
+  - latency service-level objective

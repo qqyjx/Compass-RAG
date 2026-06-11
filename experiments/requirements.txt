@@ -1,0 +1,21 @@
+# Compass experiment dependencies (the GPU host). Pin loosely; the GPU host resolves exact versions.
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4
+faiss-cpu>=1.8            # or faiss-gpu on the GPU host
+psycopg[binary]>=3.1     # pgvector via PostgreSQL 16
+pgvector>=0.3
+GPy>=1.13                # sparse GP for the Pareto bandit (or gpytorch)
+gpytorch>=1.11           # optional alt GP backend
+torch>=2.2,<2.7          # the GPU host driver 535 / CUDA 12.2 caps usable build at 2.6.0+cu124
+transformers>=4.40,<5    # transformers 5.x needs torch>=2.7 (uses torch.float8_e8m0fnu); pin <5 for the 2.6 build
+sentence-transformers>=3.0
+FlagEmbedding>=1.2       # BGE-large-en-v1.5
+datasets>=2.19           # MS MARCO / BEIR / NQ loaders
+beir>=2.0                # BEIR benchmark harness
+tqdm>=4.66
+pandas>=2.2
+matplotlib>=3.8
+pyarrow>=15.0
+# LLM-as-judge (1% online-recall proxy) served separately via vLLM:
+# vllm>=0.4   (run Qwen3-8B; not imported by the experiment process)

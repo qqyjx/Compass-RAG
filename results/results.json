@@ -1,0 +1,47 @@
+{
+  "_meta": {
+    "project": "icde2027-2",
+    "codename": "Compass",
+    "version": "0.0.1-bootstrap",
+    "created": "2026-05-08",
+    "iron_law_1": "Real, Reproducible Code — all entries must have source='measured' before paper submission",
+    "iron_law_2": "Preset Values Require User Approval — design targets live in ../design_reference/, not here",
+    "iron_law_3": "Preset Data Physically Isolated — this file rejects preset_* keys"
+  },
+  "main_results": {
+    "_status": "pending",
+    "_target_table": "Table 1",
+    "_blocked_by": ["T7 experiments code skeleton", "T8 datasets prepared", "T9 main experiments run"]
+  },
+  "ablation": {
+    "_status": "pending",
+    "_target_table": "Table 2"
+  },
+  "transfer_ablation": {
+    "_status": "pending",
+    "_target_section": "§5.5.2",
+    "_target_figure": "Figure 3 right panel + Table 2-bis"
+  },
+  "recovery": {
+    "_status": "pending",
+    "_target_section": "§5.5.1",
+    "_target_figure": "Figure 3 left panel"
+  },
+  "system_overhead": {
+    "_status": "pending",
+    "_target_table": "Table 3"
+  },
+  "sensitivity": {
+    "_status": "pending",
+    "_target_figure": "Figure 4 (4 panels)"
+  },
+  "case_study": {
+    "_status": "pending",
+    "_target_section": "§5.8",
+    "_target_figure": "Figure 5"
+  },
+  "cluster_discovery_stats": {
+    "_status": "pending",
+    "_target_section": "§3.1 + §5"
+  }
+}

@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Runtime / data caches (regenerated locally)
+runtime/
+experiments/runs/
+experiments/cache/
+experiments/checkpoints/
+*.npy
+*.npz
+*.pkl
+*.h5
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Local secrets (never commit)
+.env
+.env.local
+*.secret
